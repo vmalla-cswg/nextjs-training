@@ -1,6 +1,6 @@
 Your README file is ready. This document is structured to serve as both a technical guide and a reference for the architectural decisions discussed, such as the use of API routes and the importance of JWT security.
 
-````markdown
+
 # Next.js + Cloud SQL (PostgreSQL) Inventory System
 
 This project is a full-stack Next.js application designed with a **RESTful API architecture**. It demonstrates secure user authentication using **JWT** and **Bcrypt**, integrated with a **Google Cloud SQL PostgreSQL** database.
